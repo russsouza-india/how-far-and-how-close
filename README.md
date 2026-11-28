@@ -35,3 +35,11 @@ Then open `http://localhost:8000`.
 - Network connectivity is required for map tiles, boundary, search and routing. The app shell may load offline after it has been cached, but the map and live services will not.
 - The boundary and route checks are educational safeguards, not legal or cadastral boundary determinations. Routes may be rejected if source geometries cross or slightly exceed the boundary.
 - Road profile currently uses driving. Walking and cycling can be added with a suitable routing provider.
+
+## Copyright and licensing
+
+© 2026 Russell De Souza Ph.D., Principal, Nirmala Institute of Education, Panaji-Goa.
+
+GyaanMap Goa is funded by the Goa State Research Foundation (GSRF), Government of Goa.
+
+All original materials, including application code, are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), unless otherwise stated. Third-party materials retain their respective licences. See [LICENSE.md](LICENSE.md).
